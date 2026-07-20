@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KWASUCrib - Find Your Perfect Hostel</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+  <div class="logo">
+
+    <h1>KWASUCrib</h1>
+    <p>Helping KWASU students find safe and verified hostels.</p>
+
+  </div>
+
+  <nav>
+
+    <ul>
+
+      <li><a href="index.html">Home</a></li>
+
+      <li><a href="hostels.html">Hostels</a></li>
+
+      <li><a href="about.html">About</a></li>
+
+      <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+  </nav>
+
+<button id="theme-btn">🌙 Dark Mode</button>
+
+</header>
+
+    <main>
+      <div id="welcome-message"></div>
+
+      <section class="hero">
+        <h2>Find safe, Affordable and Verified Hostels Around KWASU</h2>
+        <p>Avoid scams. Compare hostels. Find the perfect accommodation in minutes with KWASUCrib.</p>
+
+        <button id="explore-btn">Explore Hostels</button>
+      </section>
+
+      <div class="filter-box">
+
+<select id="price-filter">
+    <option value="all">All Prices</option>
+    <option value="120">Under ₦120,000</option>
+    <option value="150">Under ₦150,000</option>
+    <option value="180">Under ₦180,000</option>
+</select>
+
+<select id="electricity-filter">
+    <option value="all">Electricity</option>
+    <option value="yes">24/7 Electricity</option>
+</select>
+
+</div>
+
+      <section class="hostels" id="hostels">
+        <h2>Featured Hostels</h2>
+
+        <article class="hostel-card" data-name="Peace Hostel" data-price
+        ="&#8358; 120,000" data-features="Verified Hostel, Fully Fenced, 5 mins to KWASU, 24/7 Electricity">
+          <img src="images/ChatGPT Image edit.jpg" alt="Peace Hostel">
+          <p class="rating">⭐ 9.4 Excellent</p>
+          <h3>Peace Hostel</h3>
+          <p>Malete, KWASU</p>
+          <p>&#8358; 120,000 Per session</p>
+          <p>✅ Verified Hostel</p>
+          <p>🔒Fully Fenced</p>
+          <p>🚶‍♀️5 mins to KWASU</p>
+          <p>💡24/7 Electricity</p>
+          <p class="likes">❤️ <span>0</span> Likes</p>
+          <button class="like-btn">❤️ Like</button>
+          <button class="favorite-btn">🤍 Save Hostel</button>
+          <button class="compare-btn">Compare</button>
+
+          <div class="review-section">
+            <textarea class="review-input" placeholder="Write a review..."></textarea>
+            <button class="review-btn">Submit Review</button>
+            <div class="reviews"></div>
+          </div>
+
+          <h2>📍 Location</h2>
+
+          <iframe
+            src="https://www.google.com/maps?q=Malete,+Kwara+State&output=embed"
+            width="100%"
+            height="300"
+            style="border:0; border-radius:12px;"
+            loading="lazy">
+        </iframe>
+        <button class="book-btn">Book Hostel</button>
+
+          <a href="peace.html" class="details-btn">View Details</a>
+        </article>
+
+        <article class="hostel-card" data-name="Divine Lodge" data-price
+        ="&#8358; 150,000" data-features="Verified Hostel, Wi-Fi, Borehole Water, 24/7 Electricity">
+          <img src="images/ChatGPT Image edit3.jpg" alt="Divine Lodge">
+          <p class="rating">⭐ 9.1 Superb</p>
+          <h3>Divine Lodge</h3>
+          <p>Malete, KWASU</p>
+          <p>&#8358; 150,000 Per session</p>
+          <p>✅Verified Hostel</p>
+          <p>💧Borehole Water</p>
+          <p>💡24/7 Electricity</p>
+          <p>📶Free Wi-Fi</p>
+          <p class="likes">❤️ <span>0</span> Likes</p>
+          <button class="like-btn">❤️ Like</button>
+          <button class="favorite-btn">🤍 Save Hostel</button>
+          <button class="compare-btn">Compare</button>
+
+          <div class="review-section">
+            <textarea class="review-input" placeholder="Write a review..."></textarea>
+            <button class="review-btn">Submit Review</button>
+            <div class="reviews"></div>
+          </div>
+
+          <h2>📍 Location</h2>
+
+          <iframe
+            src="https://www.google.com/maps?q=Malete,+Kwara+State&output=embed"
+            width="100%"
+            height="300"
+            style="border:0; border-radius:12px;"
+            loading="lazy">
+          </iframe>
+          <button class="book-btn">Book Hostel</button>
+
+          <a href="divine.html" class="details-btn">View Details</a>
+        </article>
+
+        <article class="hostel-card" data-name="Success Hostel" data-price
+        ="&#8358; 180,000" data-features="Verified Hostel, Running Water, Security, 24/7 Electricity">
+          <img src="images/ChatGPT Image edit2.jpg" alt="Success Hostel">
+          <p class="rating">⭐ 8.8 Very Good</p>
+          <h3>Success Hostel</h3>
+          <p>Malete, KWASU</p>
+          <p>&#8358; 180,000 Per session</p>
+          <p>✅Verified Hostel</p>
+          <p>💡24/7 Electricity</p>
+          <p>🚰Running Water</p>
+          <p>🛡️Security</p>
+          <p class="likes">❤️ <span>0</span> Likes</p>
+          <button class="like-btn">❤️ Like</button>
+          <button class="favorite-btn">🤍 Save Hostel</button>
+          <button class="compare-btn">Compare</button>
+
+          <div class="review-section">
+            <textarea class="review-input" placeholder="Write a review..."></textarea>
+            <button class="review-btn">Submit Review</button>
+            <div class="reviews"></div>
+          </div>
+
+          <h2>📍 Location</h2>
+
+          <iframe
+            src="https://www.google.com/maps?q=Malete,+Kwara+State&output=embed"
+            width="100%"
+            height="300"
+            style="border:0; border-radius:12px;"
+            loading="lazy">
+          </iframe>
+          <button class="book-btn">Book Hostel</button>
+
+          <a href="success.html" class="details-btn">View Details</a>
+        </article>
+      </section>
+
+      <section class="compare-section">
+
+      <h2>🏠 Hostel Comparison</h2>
+
+      <div id="comparison-box">
+      <p>Select two hostels to compare.</p>
+      </div>
+
+    </section>
+
+      <section class="search">
+        <h2>Find Your Perfect Hostel</h2>
+        <p>
+          search hostels by name, price and facilities.
+        </p>
+
+        <div class="search-box">
+
+        <input type="text" id="search-input" placeholder="Search hostel...">
+
+        <select>
+          <option>All Prices</option>
+          <option>&#8358; 100,000 - &#8358; 120,000</option>
+          <option>&#8358; 120,000 - &#8358; 150,000</option>
+          <option>&#8358; 150,000 - &#8358; 180,000</option>
+          </select>
+
+          <select>
+            <option>Facilities</option>
+            <option>24/7 Electricity</option>
+            <option>Borehole Water</option>
+            <option>Wi-Fi</option>
+            <option>Verified Hostel</option>
+            </select>
+
+            <button id="search-btn">Search</button>
+
+        </div>
+      </section>
+
+      <section class="why-us">
+        <h2>Why Choose KWASUCrib</h2>
+        <ul>
+          <li>Verified hostel listings</li>
+          <li>Affordable accommodation options</li>
+          <li>Easy hostel comparison</li>
+          <li>Trusted information for KWASU students</li>
+        </ul>
+      </section>
+
+      <section class="stats">
+        
+        <div class="stat-card">
+          <h2 class="counter" data-target="50">0</h2>
+          <p>Hostel Listed</p>
+        </div>
+
+        <div class="stat-card">
+          <h2 class="counter" data-target="40">0</h2>
+          <p>Verified Hostels</p>
+        </div>
+
+        <div class="stat-card">
+          <h2 class="counter" data-target="3000">0</h2>
+          <p>Students Helped</p>
+        </div>
+
+        <div class="stat-card">
+          <h2>4.9⭐</h2>
+          <p>Average Rating</p>
+        </div>
+
+      </section>
+
+      <section class="ai-section">
+        <h2>🤖 Ask KWASUCrib AI</h2>
+
+        <p>
+          Tell us your budget and preferences, and our AI will recommend the best hostel for you.
+        </p>
+
+                <input
+            type="text"
+            id="ai-question"
+            placeholder="Example: I need a hostel under ₦150,000 with constant electricity">
+
+        <button id="ask-ai-btn">Ask AI</button>
+
+        <div id="ai-response"></div>
+        <h3>Recent Questions</h3>
+        <div id="chat-history"></div>
+      </section>
+
+      <section class="testimonials">
+        <h2>What Students Are Saying</h2>
+
+        <article>
+          <h3>⭐⭐⭐⭐⭐</h3>
+          <p>
+            "KWASUCrib made it easy for me to find a hostel without paying any agent."
+          </p>
+          <p><strong>- Aisha, 200 Level Student</strong></p>
+        </article>
+
+        <article>
+          <h3>⭐⭐⭐⭐⭐</h3>
+          <p>
+            "I compared different hostels before choosing one. It saved me a lot of stress."
+          </p>
+          <p><strong>- Daniel, Fresher</strong></p>
+        </article>
+      </section>
+
+      <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Do I have to pay to use KWASUCrib?</h3>
+        <p>No. Searching for hostels is completely free.</p>
+
+        <h3>Are all hostels verified?</h3>
+        <p>Only hostels marked as a verified have been confirmed by the KWASUCrib team.</p>
+
+        <h3>Can I contact hostel owners directly?</h3>
+        <p>Yes. We aim to connect students directly with hostel owners whenever possible.</p>
+      </section>
+
+    </main>
+      <footer class="footer">
+        <h3>KWASUCrib</h3>
+
+        <p>
+          Helping KWASU students find trusted, safe, and affordable accommodation.
+        </p>
+
+        <p>&copy; 2026 KWASUCrib. All Rights Reserved.</p>
+          </footer>
+          <button id="topBtn">🔝</button>
+        <script src="javascript/script.js"></script>
+  </body>
+</html>
